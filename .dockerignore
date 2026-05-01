@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.env
+.env.*
+*.log
+.pytest_cache/
+.venv/
+venv/
+.git/
+tests/
+docs/
+PRD.md
+deleteSpace.py
